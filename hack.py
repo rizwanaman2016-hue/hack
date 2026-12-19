@@ -5,7 +5,7 @@ print("By Rizwan")
 pygame.mixer.init()
 pygame.mixer.music.load(os.path.join(folder, "6767.mp3"))
 q = input("Type /hack to hack:").lower()
-input("this will be dion in 60 min")
+input("this will be done in 60 min")
 n = 1000000
 sun = 0
 sum=0
