@@ -6,5 +6,5 @@ sum=0
 if q=="/hack" :
     for i in range(1, n+1):
         sum = sum+i
-        print("\nsum =", sum)
+        print(sum)
 input()
