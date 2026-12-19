@@ -6,7 +6,7 @@ pygame.mixer.init()
 pygame.mixer.music.load(os.path.join(folder, "6767.mp3"))
 q = input("Type /hack to hack:").lower()
 input("this will be done in 60 min")
-n = n = 583000
+n = 6991650
 sun = 0
 sum=0
 if q=="/hack" :
