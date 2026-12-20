@@ -17,6 +17,5 @@ if q=="/hack" :
         print(sum)
     g = ("Completed hacking", r)
     print(*g)
-    while True:
-        pygame.mixer.music.play()
+    pygame.mixer.music.play()
 input()
